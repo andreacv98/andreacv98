@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 165" width="100%">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect width="860" height="165" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Panel: Normal Gamer -->
+  <rect x="16" y="16" width="320" height="133" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+  <text x="32" y="42" class="mono" font-size="11.5" font-weight="700" fill="#94a3b8" letter-spacing="0.5">🎮 NORMAL PC GAMER</text>
+  <line x1="32" y1="52" x2="320" y2="52" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="32" y="76" class="sans" font-size="13" fill="#e2e8f0">1. Open Steam → Click "Host Friends-Only Lobby"</text>
+  <text x="32" y="98" class="sans" font-size="13" fill="#e2e8f0">2. Play with friends immediately</text>
+  <text x="32" y="130" class="mono" font-size="11.5" fill="#34d399" font-weight="600">⏱️ Setup time: 12 seconds</text>
+
+  <!-- Right Panel: Kubernetes Engineer -->
+  <rect x="352" y="16" width="492" height="133" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="368" y="42" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="0.4">☸️ ME ("WAIT, LET ME SELF-HOST THE SERVER PROPERLY FIRST")</text>
+  <line x1="368" y1="52" x2="828" y2="52" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="368" y="74" class="sans" font-size="12.5" fill="#e2e8f0">1. Bootstrap bare-metal K8s cluster with MetalLB, Cilium &amp; Rook-Ceph</text>
+  <text x="368" y="94" class="sans" font-size="12.5" fill="#e2e8f0">2. Deploy dedicated game-server &amp; TeamSpeak pods via GitOps</text>
+  <text x="368" y="114" class="sans" font-size="12.5" fill="#e2e8f0">3. Tune UDP network latency &amp; automate PVC save-game backups</text>
+  <text x="368" y="135" class="mono" font-size="11.5" fill="#f87171" font-weight="600">⏱️ Setup time: 3 weekends  ·  Actual time left to play: 20 minutes</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="100%">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect width="860" height="148" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="28" class="mono" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.8">💻 THE PROGRAMMING SPECTRUM (BASED ON TRUE STORIES)</text>
+
+  <!-- Card 1: C++ -->
+  <rect x="16" y="40" width="268" height="94" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+  <text x="30" y="63" class="sans" font-size="13" font-weight="700" fill="#f87171">C++ &amp; Multithreading (FFmpeg)</text>
+  <text x="30" y="84" class="sans" font-size="12" fill="#cbd5e1">Execution speed: <tspan fill="#34d399" font-weight="600">0.1 ms</tspan></text>
+  <text x="30" y="103" class="sans" font-size="12" fill="#cbd5e1">Debugging experience:</text>
+  <text x="30" y="121" class="mono" font-size="11" fill="#f87171">Segmentation fault (core dumped)</text>
+
+  <!-- Card 2: Go -->
+  <rect x="296" y="40" width="268" height="94" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+  <text x="310" y="63" class="sans" font-size="13" font-weight="700" fill="#38bdf8">Go (Kubernetes Operators)</text>
+  <text x="310" y="84" class="sans" font-size="12" fill="#cbd5e1">Compilation speed: <tspan fill="#34d399" font-weight="600">Instant</tspan></text>
+  <text x="310" y="103" class="sans" font-size="12" fill="#cbd5e1">70% of the codebase:</text>
+  <text x="310" y="121" class="mono" font-size="11" fill="#38bdf8">if err != nil { return res, err }</text>
+
+  <!-- Card 3: Distributed CI -->
+  <rect x="576" y="40" width="268" height="94" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+  <text x="590" y="63" class="sans" font-size="13" font-weight="700" fill="#fbbf24">Distributed E2E CI Pipelines</text>
+  <text x="590" y="84" class="sans" font-size="12" fill="#cbd5e1">Code change: <tspan fill="#34d399" font-weight="600">5 mins</tspan> · CI wait: <tspan fill="#f87171" font-weight="600">2h 45m</tspan></text>
+  <text x="590" y="103" class="sans" font-size="12" fill="#cbd5e1">Standard engineering procedure:</text>
+  <text x="590" y="121" class="mono" font-size="11" fill="#fbbf24">&gt; Comment: "/retest-required" 🙏</text>
+</svg>
